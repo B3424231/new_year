@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-31T07:10:47Z",
+  "title": "Design System: Bagong Taon 2027 Broadcast Teletext",
+  "extensions": {
+    "colorMeta": {
+      "phosphor-yellow": {
+        "role": "primary",
+        "displayName": "Phosphor Yellow",
+        "canonical": "#ffff00",
+        "tonalRamp": [
+          "oklch(15% 0.062 110)",
+          "oklch(26% 0.115 110)",
+          "oklch(38% 0.168 110)",
+          "oklch(50% 0.198 110)",
+          "oklch(62% 0.211 110)",
+          "oklch(74% 0.198 110)",
+          "oklch(85% 0.168 110)",
+          "oklch(95% 0.095 110)"
+        ]
+      },
+      "teletext-cyan": {
+        "role": "primary",
+        "displayName": "Teletext Cyan",
+        "canonical": "#00e5ff",
+        "tonalRamp": [
+          "oklch(15% 0.048 207)",
+          "oklch(26% 0.088 207)",
+          "oklch(38% 0.128 207)",
+          "oklch(50% 0.148 207)",
+          "oklch(62% 0.155 207)",
+          "oklch(74% 0.148 207)",
+          "oklch(85% 0.118 207)",
+          "oklch(95% 0.055 207)"
+        ]
+      },
+      "broadcast-cobalt": {
+        "role": "secondary",
+        "displayName": "Broadcast Cobalt",
+        "canonical": "#0000c0",
+        "tonalRamp": [
+          "oklch(15% 0.088 264)",
+          "oklch(26% 0.165 264)",
+          "oklch(38% 0.228 264)",
+          "oklch(50% 0.252 264)",
+          "oklch(62% 0.228 264)",
+          "oklch(74% 0.165 264)",
+          "oklch(85% 0.098 264)",
+          "oklch(95% 0.042 264)"
+        ]
+      },
+      "broadcast-cobalt-bright": {
+        "role": "secondary",
+        "displayName": "Broadcast Cobalt Bright",
+        "canonical": "#1b36ff",
+        "tonalRamp": [
+          "oklch(15% 0.092 265)",
+          "oklch(26% 0.172 265)",
+          "oklch(38% 0.238 265)",
+          "oklch(50% 0.260 265)",
+          "oklch(62% 0.235 265)",
+          "oklch(74% 0.170 265)",
+          "oklch(85% 0.102 265)",
+          "oklch(95% 0.044 265)"
+        ]
+      },
+      "signal-crimson": {
+        "role": "tertiary",
+        "displayName": "Signal Crimson",
+        "canonical": "#c80e31",
+        "tonalRamp": [
+          "oklch(15% 0.072 18)",
+          "oklch(26% 0.132 18)",
+          "oklch(38% 0.188 18)",
+          "oklch(50% 0.218 18)",
+          "oklch(62% 0.212 18)",
+          "oklch(74% 0.162 18)",
+          "oklch(85% 0.098 18)",
+          "oklch(95% 0.038 18)"
+        ]
+      },
+      "signal-crimson-deep": {
+        "role": "tertiary",
+        "displayName": "Signal Crimson Deep",
+        "canonical": "#a60b28",
+        "tonalRamp": [
+          "oklch(15% 0.064 18)",
+          "oklch(26% 0.118 18)",
+          "oklch(38% 0.168 18)",
+          "oklch(50% 0.192 18)",
+          "oklch(62% 0.185 18)",
+          "oklch(74% 0.142 18)",
+          "oklch(85% 0.088 18)",
+          "oklch(95% 0.034 18)"
+        ]
+      },
+      "teletext-red": {
+        "role": "tertiary",
+        "displayName": "Teletext Red",
+        "canonical": "#ff2a55",
+        "tonalRamp": [
+          "oklch(15% 0.078 15)",
+          "oklch(26% 0.142 15)",
+          "oklch(38% 0.205 15)",
+          "oklch(50% 0.236 15)",
+          "oklch(62% 0.242 15)",
+          "oklch(74% 0.184 15)",
+          "oklch(85% 0.110 15)",
+          "oklch(95% 0.042 15)"
+        ]
+      },
+      "phosphor-green": {
+        "role": "tertiary",
+        "displayName": "Phosphor Green",
+        "canonical": "#00e676",
+        "tonalRamp": [
+          "oklch(15% 0.066 148)",
+          "oklch(26% 0.122 148)",
+          "oklch(38% 0.178 148)",
+          "oklch(50% 0.208 148)",
+          "oklch(62% 0.220 148)",
+          "oklch(74% 0.206 148)",
+          "oklch(85% 0.155 148)",
+          "oklch(95% 0.072 148)"
+        ]
+      },
+      "neon-magenta": {
+        "role": "tertiary",
+        "displayName": "Neon Magenta",
+        "canonical": "#ff4dff",
+        "tonalRamp": [
+          "oklch(15% 0.082 328)",
+          "oklch(26% 0.150 328)",
+          "oklch(38% 0.214 328)",
+          "oklch(50% 0.248 328)",
+          "oklch(62% 0.256 328)",
+          "oklch(74% 0.216 328)",
+          "oklch(85% 0.132 328)",
+          "oklch(95% 0.048 328)"
+        ]
+      },
+      "phosphor-amber": {
+        "role": "tertiary",
+        "displayName": "Phosphor Amber",
+        "canonical": "#ff9f1c",
+        "tonalRamp": [
+          "oklch(15% 0.056 67)",
+          "oklch(26% 0.104 67)",
+          "oklch(38% 0.148 67)",
+          "oklch(50% 0.174 67)",
+          "oklch(62% 0.182 67)",
+          "oklch(74% 0.172 67)",
+          "oklch(85% 0.128 67)",
+          "oklch(95% 0.058 67)"
+        ]
+      },
+      "crt-black": {
+        "role": "neutral",
+        "displayName": "CRT Black",
+        "canonical": "#000000",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(50% 0 0)",
+          "oklch(62% 0 0)",
+          "oklch(74% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "phosphor-white": {
+        "role": "neutral",
+        "displayName": "Phosphor White",
+        "canonical": "#f5f7f8",
+        "tonalRamp": [
+          "oklch(15% 0.002 230)",
+          "oklch(26% 0.003 230)",
+          "oklch(38% 0.003 230)",
+          "oklch(50% 0.004 230)",
+          "oklch(62% 0.004 230)",
+          "oklch(74% 0.004 230)",
+          "oklch(85% 0.003 230)",
+          "oklch(95% 0.002 230)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "DD:HH:MM:SS midnight countdown clock with tabular numerals."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Masthead station title (BAGONG TAON 2027 LIVE) and midnight banner headline."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Pyro arsenal meme titles paired with Silkscreen page codes and live clock."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "VT323 broadcast subcopy, lock alerts, taglines, live tickers, and dispatch telemetry."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase Silkscreen section bars, channel tabs, Fastext keys, badges, and action CTAs."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Standard 120ms hover/selection transition and 240ms midnight banner entrance."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile-collapse",
+        "value": "959px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary CTA Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Accessible signal-crimson primary broadcast action with yellow hairline and pixel Spark icon.",
+      "html": "<button type=\"button\" class=\"ds-cta-primary\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><rect x=\"7\" y=\"1\" width=\"2\" height=\"4\"/><rect x=\"7\" y=\"11\" width=\"2\" height=\"4\"/><rect x=\"1\" y=\"7\" width=\"4\" height=\"2\"/><rect x=\"11\" y=\"7\" width=\"4\" height=\"2\"/><rect x=\"3\" y=\"3\" width=\"2\" height=\"2\"/><rect x=\"11\" y=\"3\" width=\"2\" height=\"2\"/><rect x=\"3\" y=\"11\" width=\"2\" height=\"2\"/><rect x=\"11\" y=\"11\" width=\"2\" height=\"2\"/><rect x=\"6\" y=\"6\" width=\"4\" height=\"4\"/></svg>REVEAL MIDNIGHT NOW</button>",
+      "css": ".ds-cta-primary { appearance: none; border: 1px solid var(--tt-yellow, #ffff00); border-radius: 0; background: var(--tt-red-solid, #c80e31); color: var(--tt-white, #f5f7f8); padding: 8px 14px; font-family: var(--font-display, 'Silkscreen', monospace); font-size: 0.75rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; transition: background-color 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), color 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), transform 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-cta-primary:hover { background: var(--tt-red-solid-hover, #a60b28); transform: translateY(-1px); } .ds-cta-primary:active { transform: translateY(0); } .ds-cta-primary:focus-visible { outline: 2px solid var(--tt-yellow, #ffff00); outline-offset: 2px; }"
+    },
+    {
+      "name": "Yellow Action Button",
+      "kind": "button",
+      "refersTo": "button-yellow",
+      "description": "High-visibility phosphor-yellow secondary CTA for voice countdown rehearsal and banner dismissal.",
+      "html": "<button type=\"button\" class=\"ds-cta-yellow\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><rect x=\"5\" y=\"1\" width=\"6\" height=\"2\"/><rect x=\"2\" y=\"4\" width=\"12\" height=\"2\"/><rect x=\"2\" y=\"6\" width=\"2\" height=\"7\"/><rect x=\"12\" y=\"6\" width=\"2\" height=\"7\"/><rect x=\"2\" y=\"13\" width=\"12\" height=\"2\"/><rect x=\"7\" y=\"7\" width=\"2\" height=\"3\"/><rect x=\"7\" y=\"9\" width=\"4\" height=\"2\"/></svg>10S VOICE TEST</button>",
+      "css": ".ds-cta-yellow { appearance: none; border: 1px solid var(--tt-yellow, #ffff00); border-radius: 0; background: var(--tt-yellow, #ffff00); color: var(--tt-black, #000000); padding: 8px 14px; font-family: var(--font-display, 'Silkscreen', monospace); font-size: 0.75rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; transition: background-color 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), color 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), transform 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-cta-yellow:hover { background: var(--tt-cyan, #00e5ff); border-color: var(--tt-cyan, #00e5ff); transform: translateY(-1px); } .ds-cta-yellow:active { transform: translateY(0); } .ds-cta-yellow:focus-visible { outline: 2px solid var(--tt-yellow, #ffff00); outline-offset: 2px; }"
+    },
+    {
+      "name": "Broadcast Channel Navigation",
+      "kind": "nav",
+      "refersTo": "nav-tab",
+      "description": "Cobalt channel switcher paired with black utility actions for subpage status, voice toggle, and rehearsal.",
+      "html": "<nav class=\"ds-nav-row\" aria-label=\"Broadcast channels\"><div class=\"ds-nav-tabs\"><button type=\"button\" class=\"ds-nav-tab ds-is-active\">100 COUNTDOWN</button><button type=\"button\" class=\"ds-nav-tab\">200 KALYE</button><button type=\"button\" class=\"ds-nav-tab\">300 MOONSKY</button><button type=\"button\" class=\"ds-nav-tab\">400 SKYLINE</button></div><div class=\"ds-nav-actions\"><span class=\"ds-top-status\">SUBPAGE 01/03</span><button type=\"button\" class=\"ds-top-btn ds-is-green\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><rect x=\"1\" y=\"6\" width=\"3\" height=\"4\"/><rect x=\"4\" y=\"4\" width=\"2\" height=\"8\"/><rect x=\"6\" y=\"2\" width=\"2\" height=\"12\"/><rect x=\"10\" y=\"5\" width=\"2\" height=\"6\"/><rect x=\"13\" y=\"3\" width=\"2\" height=\"10\"/></svg>[V] VOICE ON</button></div></nav>",
+      "css": ".ds-nav-row { display: flex; align-items: stretch; justify-content: space-between; gap: 8px; padding: 0 16px; border-bottom: 1px solid var(--tt-cyan, #00e5ff); background: var(--tt-blue, #0000c0); flex-wrap: wrap; } .ds-nav-tabs { display: flex; align-items: stretch; flex-wrap: wrap; gap: 2px; } .ds-nav-tab { appearance: none; border: 0; border-radius: 0; background: transparent; color: var(--tt-white, #f5f7f8); padding: 7px 12px; font-family: var(--font-display, 'Silkscreen', monospace); font-size: 0.78rem; font-weight: 700; cursor: pointer; transition: background-color 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), color 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-nav-tab:hover:not(.ds-is-active) { background: var(--tt-blue-bright, #1b36ff); } .ds-nav-tab.ds-is-active { background: var(--tt-yellow, #ffff00); color: var(--tt-black, #000000); } .ds-nav-tab:focus-visible, .ds-top-btn:focus-visible { outline: 2px solid var(--tt-yellow, #ffff00); outline-offset: 2px; } .ds-nav-actions { display: flex; align-items: stretch; background: var(--tt-black, #000000); border-left: 1px solid var(--tt-cyan, #00e5ff); } .ds-top-status { padding: 7px 12px; font-family: var(--font-display, 'Silkscreen', monospace); font-size: 0.75rem; color: var(--tt-cyan, #00e5ff); display: inline-flex; align-items: center; font-variant-numeric: tabular-nums; } .ds-top-btn { appearance: none; border: 0; border-left: 1px solid rgba(0, 229, 255, 0.35); border-radius: 0; background: var(--tt-black, #000000); color: var(--tt-white, #f5f7f8); padding: 7px 12px; font-family: var(--font-display, 'Silkscreen', monospace); font-size: 0.75rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: background-color 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), color 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-top-btn.ds-is-green { background: var(--tt-green, #00e676); color: var(--tt-black, #000000); } .ds-top-btn:hover { background: var(--tt-blue, #0000c0); color: var(--tt-yellow, #ffff00); } .ds-top-btn:active { background: var(--tt-yellow, #ffff00); color: var(--tt-black, #000000); }"
+    },
+    {
+      "name": "Stage Telemetry Badge",
+      "kind": "chip",
+      "refersTo": "stage-badge",
+      "description": "Opaque black status badge overlaid along the upper stage edge indicating page, pyro, or lock state.",
+      "html": "<div class=\"ds-strip-badge\"><span>P200 KALYE</span><span>ACTIVE: PICCOLO</span></div>",
+      "css": ".ds-strip-badge { background: var(--tt-black, #000000); border: 1px solid var(--tt-cyan, #00e5ff); border-radius: 0; padding: 4px 10px; font-family: var(--font-display, 'Silkscreen', monospace); font-size: 0.75rem; color: var(--tt-cyan, #00e5ff); display: inline-flex; align-items: center; gap: 10px; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Countdown Broadcast Box",
+      "kind": "card",
+      "refersTo": "countdown-box",
+      "description": "Signature Teletext countdown frame combining yellow title bar, Silkscreen clockwork digits, VT323 subcopy, and dual CTAs.",
+      "html": "<div class=\"ds-countdown-box\"><div class=\"ds-box-bar\"><span>MEDIA NOCHE COUNTDOWN · TARGET 01 JAN 2027</span><span>P2027</span></div><div class=\"ds-digits\">00:08:49:46</div><div class=\"ds-digits-labels\">DAYS · HRS · MIN · SEC</div><p class=\"ds-box-sub\">Unlock at midnight to spam Piccolo, 5 Stars, Volcano &amp; aerials across Kalye NYE Street.</p></div>",
+      "css": ".ds-countdown-box { width: min(670px, 100%); background: var(--tt-black, #000000); border: 2px solid var(--tt-cyan, #00e5ff); border-radius: 0; padding: 12px 18px 14px; text-align: center; } .ds-box-bar { background: var(--tt-yellow, #ffff00); color: var(--tt-black, #000000); padding: 4px 10px; font-family: var(--font-display, 'Silkscreen', monospace); font-size: 0.75rem; font-weight: 700; display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; } .ds-digits { font-family: var(--font-display, 'Silkscreen', monospace); font-size: clamp(1.65rem, 4.15vw, 3.65rem); font-weight: 700; line-height: 0.96; color: var(--tt-yellow, #ffff00); letter-spacing: 0.03em; font-variant-numeric: tabular-nums; padding: 4px 2px; } .ds-digits-labels { margin-top: 6px; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.75rem; letter-spacing: 0.14em; color: var(--tt-cyan, #00e5ff); text-transform: uppercase; } .ds-box-sub { margin: 8px auto 0; font-family: var(--font-teletext, 'VT323', monospace); font-size: 1.2rem; line-height: 1.1; color: var(--tt-white, #f5f7f8); }"
+    },
+    {
+      "name": "Pyro Arsenal Index Rows",
+      "kind": "custom",
+      "refersTo": "arsenal-row",
+      "description": "Three-column Teletext index rows mapping numeric keycaps, JetBrains Mono titles, VT323 taglines, and category flags.",
+      "html": "<div class=\"ds-arsenal\"><button type=\"button\" class=\"ds-pyro-item ds-is-selected\"><span class=\"ds-pyro-key\">1</span><span><span class=\"ds-pyro-name\">Piccolo (Throw &amp; Run!)</span><span class=\"ds-pyro-sub\">Rapid micro snaps for non-stop spam</span></span><span class=\"ds-pyro-cat ds-is-ground\">GROUND</span></button><button type=\"button\" class=\"ds-pyro-item\"><span class=\"ds-pyro-key\">2</span><span><span class=\"ds-pyro-name\">5 Stars (Tago sa Loob!)</span><span class=\"ds-pyro-sub\">Red triangle shockwave &amp; heavy boom</span></span><span class=\"ds-pyro-cat ds-is-ground\">GROUND</span></button></div>",
+      "css": ".ds-arsenal { display: flex; flex-direction: column; background: var(--tt-black, #000000); border: 1px solid var(--tt-cyan, #00e5ff); } .ds-pyro-item { appearance: none; width: 100%; text-align: left; background: var(--tt-black, #000000); border: 0; border-bottom: 1px solid rgba(0, 229, 255, 0.25); border-radius: 0; color: var(--tt-white, #f5f7f8); padding: 5px 10px; cursor: pointer; display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; align-items: center; gap: 8px; transition: background-color 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), color 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-pyro-item:last-child { border-bottom: 0; } .ds-pyro-item:hover:not(.ds-is-selected) { background: var(--tt-blue, #0000c0); } .ds-pyro-item.ds-is-selected { background: var(--tt-yellow, #ffff00); color: var(--tt-black, #000000); } .ds-pyro-item:focus-visible { outline: 2px solid var(--tt-yellow, #ffff00); outline-offset: -2px; } .ds-pyro-key { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; background: var(--tt-blue, #0000c0); color: var(--tt-yellow, #ffff00); font-family: var(--font-display, 'Silkscreen', monospace); font-size: 0.75rem; font-weight: 700; } .ds-pyro-item.ds-is-selected .ds-pyro-key { background: var(--tt-black, #000000); color: var(--tt-yellow, #ffff00); } .ds-pyro-name { display: block; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.78rem; font-weight: 700; line-height: 1.15; } .ds-pyro-sub { display: block; font-family: var(--font-teletext, 'VT323', monospace); font-size: 1.125rem; color: var(--tt-cyan, #00e5ff); line-height: 1; } .ds-pyro-item.ds-is-selected .ds-pyro-sub { color: var(--tt-black, #000000); } .ds-pyro-cat { font-family: var(--font-display, 'Silkscreen', monospace); font-size: 0.75rem; font-weight: 700; } .ds-pyro-cat.ds-is-ground { color: var(--tt-amber, #ff9f1c); } .ds-pyro-item.ds-is-selected .ds-pyro-cat { color: var(--tt-black, #000000); }"
+    },
+    {
+      "name": "Burst Swatch Matrix & Custom Hex Input",
+      "kind": "input",
+      "refersTo": "swatch-tile",
+      "description": "Three-column palette selector paired with an inline custom hex swatch row and native color picker.",
+      "html": "<div class=\"ds-palette-block\"><div class=\"ds-palette-grid\"><button type=\"button\" class=\"ds-color-btn ds-is-selected\"><span class=\"ds-swatch-sq\" style=\"background:#ffff00\"></span><span>FIESTA</span></button><button type=\"button\" class=\"ds-color-btn\"><span class=\"ds-swatch-sq\" style=\"background:#ffcf33\"></span><span>GOLD</span></button><button type=\"button\" class=\"ds-color-btn\"><span class=\"ds-swatch-sq\" style=\"background:#ff2a55\"></span><span>RED</span></button></div><div class=\"ds-custom-row\"><button type=\"button\" class=\"ds-custom-btn\"><span class=\"ds-swatch-sq\" style=\"background:#ff5e36\"></span><span>CUSTOM HEX (#FF5E36)</span></button><input type=\"color\" aria-label=\"Pick custom firework color\" class=\"ds-color-input\" value=\"#ff5e36\"/></div></div>",
+      "css": ".ds-palette-block { background: var(--tt-black, #000000); border: 1px solid var(--tt-cyan, #00e5ff); } .ds-palette-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); } .ds-color-btn { appearance: none; border: 0; border-right: 1px solid rgba(0, 229, 255, 0.25); border-bottom: 1px solid rgba(0, 229, 255, 0.25); border-radius: 0; background: var(--tt-black, #000000); color: var(--tt-white, #f5f7f8); padding: 7px 8px; font-family: var(--font-display, 'Silkscreen', monospace); font-size: 0.75rem; cursor: pointer; display: flex; align-items: center; gap: 6px; transition: background-color 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), color 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-color-btn:nth-child(3n) { border-right: 0; } .ds-color-btn:hover:not(.ds-is-selected), .ds-custom-row:hover { background: var(--tt-blue, #0000c0); } .ds-color-btn.ds-is-selected { background: var(--tt-yellow, #ffff00); color: var(--tt-black, #000000); font-weight: 700; } .ds-swatch-sq { width: 12px; height: 12px; flex-shrink: 0; border: 1px solid var(--tt-white, #f5f7f8); } .ds-color-btn.ds-is-selected .ds-swatch-sq { border-color: var(--tt-black, #000000); } .ds-custom-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 10px; background: var(--tt-black, #000000); } .ds-custom-btn { appearance: none; border: 0; background: transparent; color: var(--tt-white, #f5f7f8); padding: 0; font-family: var(--font-display, 'Silkscreen', monospace); font-size: 0.75rem; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; flex: 1; text-align: left; } .ds-color-input { width: 36px; height: 22px; padding: 0; border: 1px solid var(--tt-white, #f5f7f8); border-radius: 0; background: var(--tt-black, #000000); cursor: pointer; } .ds-color-btn:focus-visible, .ds-custom-btn:focus-visible, .ds-color-input:focus-visible { outline: 2px solid var(--tt-yellow, #ffff00); outline-offset: 2px; }"
+    },
+    {
+      "name": "Four-Block Fastext Footer",
+      "kind": "custom",
+      "refersTo": "fastext-red",
+      "description": "Classic four-color Teletext bottom shortcut rail mapping [R], [M], [A], and [H] keys with 16x16 pixel SVG icons.",
+      "html": "<footer class=\"ds-fastext-bar\"><button type=\"button\" class=\"ds-fastext-btn ds-red\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><rect x=\"7\" y=\"1\" width=\"2\" height=\"4\"/><rect x=\"7\" y=\"11\" width=\"2\" height=\"4\"/><rect x=\"1\" y=\"7\" width=\"4\" height=\"2\"/><rect x=\"11\" y=\"7\" width=\"4\" height=\"2\"/><rect x=\"3\" y=\"3\" width=\"2\" height=\"2\"/><rect x=\"11\" y=\"3\" width=\"2\" height=\"2\"/><rect x=\"3\" y=\"11\" width=\"2\" height=\"2\"/><rect x=\"11\" y=\"11\" width=\"2\" height=\"2\"/><rect x=\"6\" y=\"6\" width=\"4\" height=\"4\"/></svg>[R] REVEAL MIDNIGHT</button><button type=\"button\" class=\"ds-fastext-btn ds-green\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><rect x=\"1\" y=\"6\" width=\"3\" height=\"4\"/><rect x=\"4\" y=\"4\" width=\"2\" height=\"8\"/><rect x=\"6\" y=\"2\" width=\"2\" height=\"12\"/><rect x=\"10\" y=\"5\" width=\"2\" height=\"2\"/><rect x=\"14\" y=\"5\" width=\"2\" height=\"2\"/><rect x=\"12\" y=\"7\" width=\"2\" height=\"2\"/><rect x=\"10\" y=\"9\" width=\"2\" height=\"2\"/><rect x=\"14\" y=\"9\" width=\"2\" height=\"2\"/></svg>[M] SOUND OFF</button><button type=\"button\" class=\"ds-fastext-btn ds-yellow\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><rect x=\"8\" y=\"1\" width=\"4\" height=\"2\"/><rect x=\"6\" y=\"3\" width=\"4\" height=\"2\"/><rect x=\"4\" y=\"5\" width=\"4\" height=\"2\"/><rect x=\"3\" y=\"7\" width=\"10\" height=\"2\"/><rect x=\"8\" y=\"9\" width=\"4\" height=\"2\"/><rect x=\"6\" y=\"11\" width=\"4\" height=\"2\"/><rect x=\"4\" y=\"13\" width=\"4\" height=\"2\"/></svg>[A] AUTO-SPAM OFF</button><button type=\"button\" class=\"ds-fastext-btn ds-cyan\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><rect x=\"4\" y=\"3\" width=\"8\" height=\"2\"/><rect x=\"2\" y=\"5\" width=\"2\" height=\"2\"/><rect x=\"12\" y=\"5\" width=\"2\" height=\"2\"/><rect x=\"0\" y=\"7\" width=\"2\" height=\"2\"/><rect x=\"14\" y=\"7\" width=\"2\" height=\"2\"/><rect x=\"6\" y=\"6\" width=\"4\" height=\"4\"/><rect x=\"2\" y=\"9\" width=\"2\" height=\"2\"/><rect x=\"12\" y=\"9\" width=\"2\" height=\"2\"/><rect x=\"4\" y=\"11\" width=\"8\" height=\"2\"/></svg>[H] HIDE HUD</button></footer>",
+      "css": ".ds-fastext-bar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; } .ds-fastext-btn { appearance: none; border: 1px solid var(--tt-black, #000000); border-radius: 0; padding: 8px 10px; font-family: var(--font-display, 'Silkscreen', monospace); font-size: 0.76rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 7px; transition: transform 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), background-color 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-fastext-btn:hover { transform: translateY(-1px); } .ds-fastext-btn:active { transform: translateY(0); } .ds-fastext-btn:focus-visible { outline: 2px solid var(--tt-yellow, #ffff00); outline-offset: 2px; } .ds-red { background: var(--tt-red-solid, #c80e31); color: var(--tt-white, #f5f7f8); } .ds-red:hover { background: var(--tt-red-solid-hover, #a60b28); } .ds-green { background: var(--tt-green, #00e676); color: var(--tt-black, #000000); } .ds-yellow { background: var(--tt-yellow, #ffff00); color: var(--tt-black, #000000); } .ds-cyan { background: var(--tt-cyan, #00e5ff); color: var(--tt-black, #000000); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Live Midnight Teletext Broadcast",
+    "overview": "This design system turns a New Year's Eve countdown and interactive pyrotechnics stage into a live CRT Teletext broadcast magazine. Pitch-black screen grounds, razor-sharp zero-radius panels, `1px` cyan hairlines, cobalt channel strips, and high-luminance phosphor accents frame an interactive night-sky canvas where street firecrackers and aerial fireworks fire on click or hold.\n\nThe shipped system rejects frosted glass overlays, rounded pill chrome, ambient drop shadows, gradient text, and emoji icon stand-ins. Where the surface brief envisioned double-height stretched display glyphs and a single edge-to-edge full-screen page, the build renders crisp 1:1 `Silkscreen` pixel typography inside a desktop two-column split (live stage beside a fixed `392px` Teletext index column) that expands to a full-viewport canvas on `[H] HIDE HUD`.",
+    "keyCharacteristics": [
+      "Pure CRT black surfaces (`#000000`) framed by crisp `1px` and `2px` cyan (`#00e5ff`), yellow (`#ffff00`), and red (`#ff2a55`) hairlines with strictly `0px` corner radii.",
+      "Self-hosted pixel and terminal typography pairing `Silkscreen` display chrome, `VT323` broadcast copy, and `JetBrains Mono` structured titles.",
+      "Color-blocked solid state inversions (yellow, cyan, green, or cobalt fills with high-contrast black or white ink) instead of translucent hover tints or shadows.",
+      "Four-block color-coded Fastext footer (`[R]` / `[M]` / `[A]` / `[H]`) paired with 16x16 grid-aligned pixel SVG icons."
+    ],
+    "rules": [
+      {
+        "name": "The Pitch-Black Phosphor Rule",
+        "body": "Every panel, resting row, and button well sits on pure `#000000` so bright yellow, cyan, green, and canvas sparks carry maximum contrast without gray haze.",
+        "section": "colors"
+      },
+      {
+        "name": "The Accessible Signal Crimson Rule",
+        "body": "White-ink red buttons always use `#c80e31` (`#a60b28` on hover), while bright `#ff2a55` is restricted to `1px`/`2px` borders, swatches, and canvas sparks.",
+        "section": "colors"
+      },
+      {
+        "name": "The Solid-Inversion Selection Rule",
+        "body": "Active navigation tabs, filters, arsenal items, and palette tiles invert solidly to `#ffff00`, `#00e5ff`, or `#00e676` fills with `#000000` ink rather than subtle border glows or translucent washes.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Clockwork Rule",
+        "body": "All ticking countdown digits, live clocks, subpage counters, and shot telemetry apply `tabular-nums` so numbers never shift horizontally on update.",
+        "section": "typography"
+      },
+      {
+        "name": "The Self-Hosted Pixel Voice Rule",
+        "body": "All three faces (`Silkscreen`, `VT323`, `JetBrains Mono`) load locally as `.woff2` assets; never substitute platform system sans-serif or unhosted display fonts.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-Screen Wireframe Rule",
+        "body": "Surfaces remain strictly planar with zero drop shadows or blurred halos; hierarchy comes exclusively from border weight (`1px` outer frames vs. `2px` active stage overlays), color-blocked header strips, and solid fill inversions.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep every panel, button, badge, and swatch strictly square (`0px` radius) and partition zones using `1px` or `2px` solid hairlines and full-bleed color title bars.",
+      "Do invert active controls completely (`#ffff00`, `#00e5ff`, or `#00e676` fill with `#000000` ink) and use Signal Crimson (`#c80e31`, `#a60b28` hover) for filled red buttons with `#f5f7f8` text.",
+      "Do apply `tabular-nums` to all countdown digits, clocks, subpage readouts, and launch counters, and disable positional hover lifts under `prefers-reduced-motion: reduce`.",
+      "Do style browser surfaces (`::selection`, `:focus-visible`, scrollbars) from the Teletext cyan/yellow/black palette and author icons as 16x16 `<rect>` pixel-grid SVGs."
+    ],
+    "donts": [
+      "Don't add `border-radius`, `box-shadow`, translucent frosted glass (`backdrop-filter`), or gradient text fills to Teletext UI chrome.",
+      "Don't nest bordered cards inside the Teletext sidebar; separate index sections with edge-to-edge `1px` cyan rules and colored header strips.",
+      "Don't substitute emoji glyphs, third-party curved icon libraries, or unhosted platform display fonts for the self-hosted `Silkscreen` / `VT323` / `JetBrains Mono` faces and pixel SVGs.",
+      "Don't place white text over bright Teletext Red (`#ff2a55`); reserve `#ff2a55` for dark-ground borders, swatches, and canvas fireworks."
+    ]
+  }
+}
